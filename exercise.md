@@ -25,33 +25,6 @@ You must implement the following dunder methods and properties for the `Vector` 
 
 **You can test your class using the following code:**
 
-**Toteuta Vector-luokka**
-
-Toteuta `Vector`-luokka, jolla on kaksi attribuuttia: `x` ja `y`. Olio voidaan luoda komennolla `Vector(x, y)`, jolloin `x` ja `y` ovat olion attribuutteja.
-
-Sinun tulee toteuttaa seuraavat dunder-metodit ja ominaisuudet `Vector`-luokalle:
-
-1. `__eq__` (yhtäsuuruus):
-   `Vector(x1, y1) == Vector(x2, y2)` palauttaa `True`, jos `x1 == x2` ja `y1 == y2`.
-
-2. `__ne__` (erisuuruus):
-   `Vector(x1, y1) != Vector(x2, y2)` palauttaa `True`, jos `x1 != x2` tai `y1 != y2`.
-
-3. `__add__` (yhteenlasku):
-   `Vector(x1, y1) + Vector(x2, y2)` palauttaa olion `Vector(x1 + x2, y1 + y2)`.
-
-4. `__sub__` (vähennyslasku):
-   `Vector(x1, y1) - Vector(x2, y2)` palauttaa olion `Vector(x1 - x2, y1 - y2)`.
-
-5. `__neg__` (negatiivinen):
-   `-Vector(x, y)` palauttaa olion `Vector(-x, -y)`.
-
-6. Toteuta tarvittavat dunder-metodit, jotta sekä `Vector(x, y) * n` että `n * Vector(x, y)` palauttavat olion `Vector(x*n, y*n)`. `n` voi olla joko `int` tai `float`.
-
-7. `length`-ominaisuus:
-   Palauttaa vektorin pituuden kaavalla `sqrt(x² + y²)`. `sqrt`-funktio löytyy `math`-moduulista.
-
-**Voit testata luokkaasi seuraavalla koodilla:**
 v1 = Vector(2, 3)
 v2 = Vector(3, 2)
 
