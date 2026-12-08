@@ -2,9 +2,7 @@
 # Correr:
 #   cd ~/Desktop/python-ejercicios/vectores
 #   python3 01-vector.py
-
-import math
-
+#import math no es necesario en este caso pero si tenemos funciones de matematicas ya hechas entonces si
 
 class Vector:
     def __init__(self, x, y):
