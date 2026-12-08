@@ -45,7 +45,7 @@ class Vector:
         return math.sqrt(self.x ** 2 + self.y ** 2)
 
     def __repr__(self):
-        return f"Vector({self.x}, {self.y})"
+        return f'Vector({self.x}, {self.y})'
 
 
 # Crear objetos
